@@ -3,6 +3,7 @@
 <h2>Problem Solving</h2><br/>
 
 [![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=uridongnet)](https://solved.ac/uridongnet/)
+![mazandi profile](http://mazandi.herokuapp.com/api?handle=uridongnet&theme=cold)
 
 <p>
   <h2>Credly</h2><br/>
